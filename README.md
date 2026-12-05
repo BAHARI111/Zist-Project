@@ -9,6 +9,8 @@ Deux interfaces web conçues et développées par **Mohammed Bahari**.
 
 </div>
 
+> Les liens **Essayer la démo** passent par raw.githack.com. Si une page de confirmation apparaît, vérifiez que la source est ce dépôt, puis cliquez sur **Open the page**. Les captures ouvrent les vidéos directement.
+
 ## 01 · Les bouteilles en 3D
 
 [![Voir la vidéo des bouteilles ZEST alignées sur un fond pêche](media/Bouteilles.jpg)](https://cdn.jsdelivr.net/gh/BAHARI111/Zist-Project@main/media/Bouteilles.mp4)
